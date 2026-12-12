@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API = '/api'
+const API = import.meta.env.VITE_API_URL || (import.meta.env.PROD ? 'https://tpms-pm9m.vercel.app/api' : '/api')
 
 function Icon({ name, size = 18 }) {
   const paths = {

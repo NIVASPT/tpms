@@ -43,3 +43,11 @@ A Trello/Jira-style task and project management application.
 Open `http://localhost:5173`.
 
 The login screen includes an **Explore with demo workspace** option. If MongoDB is not running, the API explicitly falls back to an in-memory store for local development.
+
+## Deployed application
+
+- Frontend: https://tpms-eight.vercel.app/
+- Backend API: https://tpms-pm9m.vercel.app/
+
+The production frontend sends API requests to the deployed backend. Set
+`VITE_API_URL` at build time to override the default API base URL.
